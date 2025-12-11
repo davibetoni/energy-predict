@@ -1,16 +1,16 @@
-# 🔌 Sistema Inteligente de Previsão de Consumo de Energia
+# Sistema Inteligente de Previsão de Consumo de Energia
 
 Sistema completo de análise e previsão de consumo de energia residencial usando Machine Learning e Streamlit.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
-### 📊 Análise Exploratória
+### Análise Exploratória
 - Upload de dados (CSV/XLSX) ou uso de dados sintéticos
 - Visualizações interativas (séries temporais, distribuições, correlações)
 - Análise de sazonalidade
 - Estatísticas descritivas completas
 
-### 🤖 Treinamento de Modelos
+### Treinamento de Modelos
 - **3 algoritmos disponíveis:**
   - Random Forest (padrão)
   - Linear Regression
@@ -19,13 +19,13 @@ Sistema completo de análise e previsão de consumo de energia residencial usand
 - Gráficos Real vs Predito
 - Importância das variáveis
 
-### 🔮 Previsões
+### Previsões
 - Previsão individual por mês
 - Previsões em lote (12 meses futuros)
 - Comparação com histórico
 - Classificação de consumo (Alto/Normal/Baixo)
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 trabalho_final/
@@ -39,7 +39,7 @@ trabalho_final/
     └── training.py      # Treinamento de modelos
 ```
 
-## 🛠️ Instalação e Execução
+## Instalação e Execução
 
 ### 1. Clone o repositório
 ```bash
@@ -62,7 +62,7 @@ streamlit run app.py
 http://localhost:8501
 ```
 
-## 📊 Formato dos Dados
+## Formato dos Dados
 
 O sistema detecta automaticamente as colunas, mas recomenda-se:
 
@@ -79,7 +79,7 @@ mes,consumo_kwh,temperatura,moradores
 - **Temperatura:** temp, temperatura
 - **Moradores:** morador, moradores, pessoa
 
-## 🚀 Deploy no Streamlit Cloud
+## Deploy no Streamlit Cloud
 
 ### 1. Prepare o repositório
 - Certifique-se que todos os arquivos estão commitados
@@ -96,7 +96,7 @@ mes,consumo_kwh,temperatura,moradores
 ### 3. Configurações adicionais
 O sistema funciona 100% na nuvem, sem necessidade de configurações extras.
 
-## 🔧 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Frontend:** Streamlit
 - **ML:** scikit-learn, LightGBM
@@ -104,7 +104,7 @@ O sistema funciona 100% na nuvem, sem necessidade de configurações extras.
 - **Dados:** Pandas, NumPy
 - **Deploy:** Streamlit Cloud
 
-## 📈 Exemplos de Uso
+## Exemplos de Uso
 
 ### 1. Dados de Exemplo
 O sistema inclui dados sintéticos para demonstração com:
@@ -120,13 +120,13 @@ Aceita arquivos CSV/XLSX com detecção automática de colunas.
 - **Linear Regression:** Rápido e interpretável
 - **LightGBM:** Alta performance para grandes datasets
 
-## 🎯 Métricas de Avaliação
+## Métricas de Avaliação
 
 - **MAE (Mean Absolute Error):** Erro médio absoluto
 - **RMSE (Root Mean Square Error):** Raiz do erro quadrático médio
 - **R² (Coefficient of Determination):** Coeficiente de determinação
 
-## 🔮 Funcionalidades de Previsão
+## Funcionalidades de Previsão
 
 ### Previsão Individual
 - Selecione mês, temperatura e número de moradores
@@ -137,22 +137,10 @@ Aceita arquivos CSV/XLSX com detecção automática de colunas.
 - Gráfico histórico vs futuro
 - Tabela detalhada
 
-## 📚 Documentação Técnica
+## Documentação Técnica
 
 - **[TRAINING_GUIDE.md](TRAINING_GUIDE.md):** Explicação detalhada do funcionamento do módulo training.py
   - Pipeline completo de ML
   - Funcionamento de cada algoritmo
   - Métricas de avaliação
   - Sistema de predições
-
-## 📞 Suporte
-
-Para dúvidas ou problemas:
-1. Verifique se todas as dependências estão instaladas
-2. Confirme o formato dos dados
-3. Teste com os dados de exemplo primeiro
-4. Consulte o [TRAINING_GUIDE.md](TRAINING_GUIDE.md) para detalhes técnicos
-
-## 📄 Licença
-
-Projeto acadêmico - UNESP - Inteligência Artificial
